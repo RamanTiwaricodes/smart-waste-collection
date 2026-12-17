@@ -1,0 +1,20 @@
+# Python virtual environment and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables (NEVER commit real credentials)
+.env
+
+# Uploaded user images (keep .gitkeep only)
+static/uploads/*
+!static/uploads/.gitkeep
+
+# IDE & OS files
+.vscode/
+.idea/
+.pytest_cache/
+Thumbs.db
+.DS_Store
